@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>শুভ পরিণয় ও বধূবরণ | কৌস্তভ ও জিনিয়া </title>
+  <!-- Browser Tab Icon (Favicon) asd -->
+  <link rel="icon" type="image/jpeg" href="./bor-n-bou.png" />
+  <link rel="apple-touch-icon" href="./bor-n-bou.png" />
+
+  <!-- Google Fonts: Authentic Bengali Typography + Cinzel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&family=Tiro+Bangla:ital@0;1&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crimson: {
+              DEFAULT: '#6B0F1A',
+              light: '#8A1523',
+              dark: '#4A0810',
+              deep: '#2F0409'
+            },
+            ivory: {
+              DEFAULT: '#FDF6E9',
+              warm: '#F5E6CC',
+              soft: '#FFFBF2'
+            },
+            gold: {
+              DEFAULT: '#C9A227',
+              light: '#E5C158',
+              pale: '#F5E3A8',
+              muted: '#9C7B19'
+            }
+          },
+          fontFamily: {
+            tiro: ['"Tiro Bangla"', 'serif'],
+            serifBn: ['"Noto Serif Bengali"', 'serif'],
+            sansBn: ['"Hind Siliguri"', 'sans-serif'],
+            cinzel: ['"Cinzel"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --crimson: #6B0F1A;
+      --crimson-dark: #4A0810;
+      --ivory: #FDF6E9;
+      --gold: #C9A227;
+      --gold-light: #E5C158;
+    }
+
+    body {
+      background-color: var(--ivory);
+      color: #2B1810;
+      font-family: 'Hind Siliguri', sans-serif;
+      overflow-x: hidden;
+    }
+
+    body.splash-active {
+      overflow: hidden;
+    }
+
+    /* Subtle Mandala / Alpona Background Pattern */
+    .alpona-bg {
+      background-image:
+        radial-gradient(circle at center, rgba(201, 162, 39, 0.09) 0%, transparent 62%),
+        repeating-radial-gradient(circle at center, rgba(201, 162, 39, 0.045) 0, rgba(201, 162, 39, 0.045) 1px, transparent 1px, transparent 24px);
+    }
+
+    /*
+    .crimson-gradient {
+      background: radial-gradient(circle at 50% 35%, #841421 0%, #6B0F1A 45%, #4A0810 100%);
+    }
+    */
+
+    .crimson-gradient {
+      background: radial-gradient(circle at 50% 35%, #8A1523 0%, #6B0F1A 48%, #4A0810 85%, #2F0409 100%);
+    }
+
+    /* Repeating Top & Bottom Gold Filigree Chain Border Bands */
+    .scallop-divider,
+    .scallop-divider-dark,
+    .filigree-band {
+      height: 36px;
+      width: 100%;
+      background-color: #4A0810;
+      border-top: 2px solid #E5C158;
+      border-bottom: 2px solid #E5C158;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='36' viewBox='0 0 56 36'%3E%3Cpath d='M28 3 L42 18 L28 33 L14 18 Z' fill='none' stroke='%23E5C158' stroke-width='1.5'/%3E%3Cpath d='M28 8 L36 18 L28 28 L20 18 Z' fill='%236B0F1A' stroke='%23F5E3A8' stroke-width='1'/%3E%3Ccircle cx='28' cy='18' r='2.5' fill='%23F5E3A8'/%3E%3Cpath d='M0 18 Q7 6 14 18 Q7 30 0 18 Z' fill='none' stroke='%23C9A227' stroke-width='1.3'/%3E%3Cpath d='M42 18 Q49 6 56 18 Q49 30 42 18 Z' fill='none' stroke='%23C9A227' stroke-width='1.3'/%3E%3Ccircle cx='7' cy='18' r='1.6' fill='%23E5C158'/%3E%3Ccircle cx='49' cy='18' r='1.6' fill='%23E5C158'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-position: center;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Swaying Brass Lamps (প্রদীপ) */
+    @keyframes swayLeft {
+
+      0%,
+      100% {
+        transform: rotate(-4deg);
+      }
+
+      50% {
+        transform: rotate(4deg);
+      }
+    }
+
+    @keyframes swayRight {
+
+      0%,
+      100% {
+        transform: rotate(4deg);
+      }
+
+      50% {
+        transform: rotate(-4deg);
+      }
+    }
+
+    .lamp-left {
+      transform-origin: top center;
+      animation: swayLeft 4.4s ease-in-out infinite;
+    }
+
+    .lamp-right {
+      transform-origin: top center;
+      animation: swayRight 4.9s ease-in-out infinite;
+    }
+
+    @keyframes flicker {
+
+      0%,
+      100% {
+        opacity: 0.88;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 1;
+        transform: scale(1.14);
+      }
+    }
+
+    .flame {
+      transform-origin: center bottom;
+      animation: flicker 1.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes slowSpin {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .mandala-spin {
+      animation: slowSpin 95s linear infinite;
+    }
+
+    @keyframes gentleBounce {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(7px);
+      }
+    }
+
+    .scroll-bounce {
+      animation: gentleBounce 2s ease-in-out infinite;
+    }
+
+    /* Interactive Opening Envelope */
+    #splash-screen {
+      transition: opacity 0.85s ease, visibility 0.85s ease, transform 0.85s ease;
+    }
+
+    #splash-screen.fade-out {
+      opacity: 0;
+      visibility: hidden;
+      transform: scale(1.05);
+      pointer-events: none;
+    }
+
+    .env-flap {
+      transform-origin: top center;
+      transition: transform 0.75s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .env-opened .env-flap {
+      transform: rotateX(180deg);
+    }
+
+    .env-seal {
+      transition: transform 0.35s ease, box-shadow 0.35s ease, opacity 0.4s ease;
+    }
+
+    .env-seal:hover {
+      transform: translate(-50%, -50%) scale(1.08);
+      box-shadow: 0 0 28px rgba(229, 193, 88, 0.75);
+    }
+
+    .env-opened .env-seal {
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, -50%) scale(0.7);
+    }
+
+    /* Gold Shimmer Text */
+    .gold-text {
+      background: linear-gradient(135deg, #F5E3A8 0%, #E5C158 45%, #C9A227 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Active Countdown Toggle Button */
+    .cd-tab-active {
+      background: linear-gradient(135deg, #E5C158 0%, #C9A227 100%);
+      color: #2F0409;
+      border-color: #E5C158;
+      box-shadow: 0 6px 18px rgba(201, 162, 39, 0.35);
+    }
+
+    /* Falling Flower Petals (পুষ্পবৃষ্টি) */
+    .petal {
+      position: absolute;
+      top: 110px;
+      pointer-events: none;
+      z-index: 15;
+      opacity: 0;
+      animation: petalFall linear forwards;
+    }
+
+    @keyframes petalFall {
+      0% {
+        opacity: 0;
+        transform: translate(0, 0) rotate(0deg) scale(0.9);
+      }
+
+      12% {
+        opacity: 0.92;
+      }
+
+      85% {
+        opacity: 0.85;
+      }
+
+      100% {
+        opacity: 0;
+        transform: translate(var(--drift-x, 40px), var(--fall-y, 520px)) rotate(var(--rot, 360deg)) scale(0.75);
+      }
+    }
+
+    /* Flying Butterflies on Envelope Splash */
+    .splash-butterfly {
+      position: absolute;
+      z-index: 25;
+      pointer-events: none;
+      filter: drop-shadow(0 4px 12px rgba(229, 193, 88, 0.45));
+      animation: butterflyFloat var(--dur, 9s) ease-in-out var(--delay, 0s) infinite;
+    }
+
+    .splash-butterfly .wing-left {
+      transform-origin: 24px 20px;
+      animation: flapLeft 0.45s ease-in-out infinite alternate;
+    }
+
+    .splash-butterfly .wing-right {
+      transform-origin: 24px 20px;
+      animation: flapRight 0.45s ease-in-out infinite alternate;
+    }
+
+    @keyframes flapLeft {
+      0% {
+        transform: rotateY(0deg) rotate(-6deg);
+      }
+
+      100% {
+        transform: rotateY(65deg) rotate(8deg);
+      }
+    }
+
+    @keyframes flapRight {
+      0% {
+        transform: rotateY(0deg) rotate(6deg);
+      }
+
+      100% {
+        transform: rotateY(-65deg) rotate(-8deg);
+      }
+    }
+
+    @keyframes butterflyFloat {
+
+      0%,
+      100% {
+        transform: translate(0px, 0px) rotate(var(--tilt, 0deg));
+      }
+
+      25% {
+        transform: translate(var(--dx1, 28px), var(--dy1, -24px)) rotate(calc(var(--tilt, 0deg) + 10deg));
+      }
+
+      50% {
+        transform: translate(var(--dx2, -14px), var(--dy2, -42px)) rotate(calc(var(--tilt, 0deg) - 8deg));
+      }
+
+      75% {
+        transform: translate(var(--dx3, -34px), var(--dy3, -12px)) rotate(calc(var(--tilt, 0deg) + 6deg));
+      }
+    }
+  </style>
+</head>
+
+<body class="splash-active antialiased selection:bg-crimson selection:text-gold-pale">
+
+  <!-- =====================================================================
+       1. INTERACTIVE OPENING ENVELOPE (খাম)
+       ===================================================================== -->
+  <div id="splash-screen"
+    class="fixed inset-0 z-50 flex flex-col items-center justify-center crimson-gradient alpona-bg px-4">
+    <!-- Rotating Mandala Watermark -->
+    <div class="pointer-events-none fixed inset-0 flex items-center justify-center opacity-15 overflow-hidden">
+      <svg class="w-[560px] h-[560px] md:w-[820px] md:h-[820px] mandala-spin" viewBox="0 0 200 200" fill="none"
+        stroke="#E5C158" stroke-width="0.6">
+        <circle cx="100" cy="100" r="92" stroke-dasharray="3 3" />
+        <circle cx="100" cy="100" r="76" />
+        <circle cx="100" cy="100" r="58" stroke-dasharray="2 4" />
+        <circle cx="100" cy="100" r="38" />
+        <g>
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(30 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(60 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(90 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(120 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(150 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(180 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(210 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(240 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(270 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(300 100 100)" />
+          <path d="M100 8 C114 36, 114 64, 100 92 C86 64, 86 36, 100 8Z" transform="rotate(330 100 100)" />
+        </g>
+      </svg>
+    </div>
+
+    <div class="relative z-10 flex flex-col items-center text-center">
+      <p class="font-tiro text-gold-pale text-base sm:text-lg tracking-wider mb-6">
+        শ্রীশ্রী প্রজাপতযে নমঃ
+      </p>
+
+      <!-- Red and Gold Envelope -->
+      <div id="splash-envelope" role="button" tabindex="0" aria-label="খাম স্পর্শ করে নিমন্ত্রণ খুলুন"
+        class="relative w-[300px] sm:w-[390px] h-[205px] sm:h-[255px] bg-gradient-to-br from-[#7D121F] to-[#4A0810] rounded-xl shadow-[0_28px_70px_rgba(0,0,0,0.65)] border-2 border-gold-light/70 cursor-pointer select-none"
+        style="perspective: 950px;">
+        <div class="absolute inset-2 border border-gold-light/35 rounded-lg pointer-events-none"></div>
+
+        <!-- Envelope Body Folds -->
+        <svg class="absolute inset-0 w-full h-full rounded-xl pointer-events-none" viewBox="0 0 380 250"
+          preserveAspectRatio="none">
+          <polygon points="0,0 190,136 0,250" fill="#630D17" stroke="#C9A227" stroke-width="0.9" />
+          <polygon points="380,0 190,136 380,250" fill="#630D17" stroke="#C9A227" stroke-width="0.9" />
+          <polygon points="0,250 190,118 380,250" fill="#520A13" stroke="#E5C158" stroke-width="1" />
+        </svg>
+
+        <!-- Top Flap -->
+        <div class="env-flap absolute top-0 left-0 w-full h-[58%] z-10">
+          <svg class="w-full h-full drop-shadow-md" viewBox="0 0 380 145" preserveAspectRatio="none">
+            <polygon points="0,0 380,0 190,138" fill="#8A1523" stroke="#E5C158" stroke-width="1.6" />
+          </svg>
+        </div>
+
+        <!-- Golden Wax Seal -->
+        <div
+          class="env-seal absolute top-[54%] left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-br from-[#F5E3A8] via-[#E5C158] to-[#9C7B19] border-2 border-ivory shadow-[0_10px_25px_rgba(0,0,0,0.5)] flex items-center justify-center">
+          <div
+            class="w-[82%] h-[82%] rounded-full border border-dashed border-crimson-dark/60 flex flex-col items-center justify-center text-center px-1">
+            <span class="font-tiro text-crimson-deep text-base sm:text-lg font-bold leading-tight">শুভ<br />পরিণয়</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8">
+        <h2 class="font-serifBn text-3xl sm:text-4xl font-bold gold-text tracking-wide pt-2">
+          কৌস্তভ ও জিনিয়া
+        </h2>
+        <p class="font-cinzel text-xs sm:text-sm tracking-[0.28em] text-gold-pale/90 uppercase mt-1">
+          KAUSTAV &amp; ZINNIA
+        </p>
+        <p class="font-sansBn text-sm text-ivory/85 mt-3 tracking-wide animate-pulse">
+          খাম স্পর্শ করে নিমন্ত্রণ খুলুন
+        </p>
+        <p class="font-cinzel text-[11px] tracking-[0.2em] text-gold-light/85 uppercase mt-1">
+          Open Invitation / নিমন্ত্রণ পত্র খুলুন
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content" class="w-full overflow-x-hidden">
+
+    <!-- =====================================================================
+         2. HERO SECTION (With Bride-Groom Silhouette SVG Art & Brass Lamps)
+         ===================================================================== -->
+    <section id="hero"
+      class="relative min-h-screen w-full crimson-gradient alpona-bg flex flex-col items-center justify-center text-center px-10 sm:px-20 md:px-28 py-24 overflow-hidden">
+      <!-- TOP GOLD FILIGREE CHAIN BORDER BAND -->
+      <div class="filigree-band absolute top-0 left-0 right-0 z-20"></div>
+      <!-- Swaying Brass Lamp Left (প্রদীপ) -->
+      <div class="lamp-left pointer-events-none absolute top-0 left-3 sm:left-10 md:left-16 z-10 w-14 sm:w-20 md:w-24">
+        <svg viewBox="0 0 80 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="40" y1="0" x2="40" y2="95" stroke="#E5C158" stroke-width="2" stroke-dasharray="3 2" />
+          <circle cx="40" cy="95" r="4.5" fill="#E5C158" />
+          <path d="M22 115 Q40 95 58 115" stroke="#E5C158" stroke-width="2" fill="none" />
+          <ellipse cx="40" cy="122" rx="22" ry="7" fill="#C9A227" stroke="#F5E3A8" stroke-width="1" />
+          <path d="M20 122 Q40 145 60 122 Z" fill="#9C7B19" />
+          <path d="M35 139 L40 165 L45 139 Z" fill="#E5C158" />
+          <path class="flame" d="M40 98 C46 108 46 116 40 119 C34 116 34 108 40 98Z" fill="#FFD166" />
+          <circle class="flame" cx="40" cy="112" r="15" fill="url(#glow)" opacity="0.5" />
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFD166" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="#FFD166" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- Swaying Brass Lamp Right (প্রদীপ) -->
+      <div
+        class="lamp-right pointer-events-none absolute top-0 right-3 sm:right-10 md:right-16 z-10 w-14 sm:w-20 md:w-24">
+        <svg viewBox="0 0 80 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="40" y1="0" x2="40" y2="108" stroke="#E5C158" stroke-width="2" stroke-dasharray="3 2" />
+          <circle cx="40" cy="108" r="4.5" fill="#E5C158" />
+          <path d="M22 128 Q40 108 58 128" stroke="#E5C158" stroke-width="2" fill="none" />
+          <ellipse cx="40" cy="135" rx="22" ry="7" fill="#C9A227" stroke="#F5E3A8" stroke-width="1" />
+          <path d="M20 135 Q40 158 60 135 Z" fill="#9C7B19" />
+          <path d="M35 152 L40 176 L45 152 Z" fill="#E5C158" />
+          <path class="flame" d="M40 111 C46 121 46 129 40 132 C34 129 34 121 40 111Z" fill="#FFD166" />
+          <circle class="flame" cx="40" cy="125" r="15" fill="url(#glow)" opacity="0.5" />
+        </svg>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-3xl mx-auto">
+        <p class="font-tiro text-gold-pale text-base sm:text-xl tracking-widest mb-1">
+          শ্রীশ্রী প্রজাপতযে নমঃ
+        </p>
+        <p class="font-cinzel text-[11px] sm:text-xs tracking-[0.28em] text-gold-light/85 uppercase mb-2">
+          Wedding &amp; Reception Invitation
+        </p>
+        <p class="font-sansBn text-gold-light text-sm sm:text-base tracking-[0.2em] uppercase mb-5">
+          শুভ পরিণয় ও বধূবরণ
+        </p>
+
+        <!-- Bengali Bride-Groom Silhouette SVG Art -->
+        <div class="flex justify-center mb-6">
+          <div
+            class="w-45 h-45 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full border-2 border-gold-light/70 bg-black/20 backdrop-blur-[2px] flex items-center justify-center shadow-[0_12px_35px_rgba(0,0,0,0.45)] overflow-hidden p-2">
+            <img src="./bor-n-bou.png" alt="Kaustav and Zinnia" class="w-full h-full object-contain rounded-full" />
+          </div>
+        </div>
+
+        <h1
+          class="font-serifBn font-bold text-4xl sm:text-6xl md:text-7xl gold-text leading-[1.3] pt-3 drop-shadow-[0_6px_18px_rgba(0,0,0,0.45)] mb-4 ">
+          কৌস্তভ <span class="font-tiro text-3xl sm:text-5xl font-normal text-gold-pale mx-1">ও</span> জিনিয়া
+        </h1>
+
+        <p class="font-cinzel text-xs sm:text-sm tracking-[0.26em] text-gold-pale/85 uppercase mb-7">
+          Kaustav Pallob &amp; Zinnia Ghosh
+        </p>
+
+        <!-- Two Key Dates Pill -->
+        <div
+          class="inline-flex flex-col sm:flex-row items-center gap-3 sm:gap-5 px-6 py-3.5 rounded-2xl border border-gold-light/45 bg-black/20 backdrop-blur-sm">
+          <div class="text-center">
+            <span class="block font-sansBn text-[11px] text-gold-light uppercase tracking-wider">শুভ বিবাহ ·
+              Wedding</span>
+            <span class="font-tiro text-sm sm:text-base text-ivory block">২২শে ফেব্রুয়ারী ২০২৭</span>
+            <span class="font-cinzel text-[11px] text-gold-pale/85 tracking-wider">22nd February 2027</span>
+          </div>
+          <span class="hidden sm:block text-gold-light">✦</span>
+          <div class="text-center">
+            <span class="block font-sansBn text-[11px] text-gold-light uppercase tracking-wider">বধূবরণ ও প্রীতিভোজ ·
+              Reception</span>
+            <span class="font-tiro text-sm sm:text-base text-ivory block">২৪শে ফেব্রুয়ারী ২০২৭</span>
+            <span class="font-cinzel text-[11px] text-gold-pale/85 tracking-wider">24th February 2027</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#introduction"
+        class="absolute bottom-7 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-1 text-gold-pale/85 hover:text-gold-light transition-colors">
+        <span class="font-sansBn text-xs tracking-wider">নিচে স্ক্রল করুন · Scroll Down</span>
+        <svg class="w-5 h-5 scroll-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+
+      <!-- BOTTOM GOLD FILIGREE CHAIN BORDER BAND -->
+      <div class="filigree-band absolute bottom-0 left-0 right-0 z-20"></div>
+    </section>
+
+    <!-- =====================================================================
+         3. পরিচিতি · COUPLE & FAMILY
+         ===================================================================== -->
+    <section id="introduction" class="relative w-full bg-ivory py-20 sm:py-28 px-4 sm:px-8 overflow-hidden">
+      <div class="max-w-5xl mx-auto">
+        <div class="reveal text-center mb-14">
+          <p class="font-cinzel text-xs tracking-[0.28em] text-gold-muted uppercase mb-2">Couple &amp; Family</p>
+          <h2 class="font-serifBn text-3xl sm:text-4xl font-bold text-crimson mb-3">পরিচিতি </h2>
+          <div class="flex items-center justify-center gap-3">
+            <span class="h-[1px] w-16 bg-gold/60"></span>
+            <span class="text-gold text-sm">❖</span>
+            <span class="h-[1px] w-16 bg-gold/60"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+          <!-- Groom's Family Card (পাত্রপক্ষ) -->
+          <div
+            class="reveal bg-ivory-soft rounded-3xl border-2 border-gold/50 p-7 sm:p-9 shadow-[0_14px_40px_rgba(107,15,26,0.09)] relative overflow-hidden">
+            <div class="flex items-center justify-between mb-6 pb-4 border-b border-gold/30">
+              <div>
+                <span
+                  class="inline-block font-sansBn text-xs font-semibold bg-crimson text-gold-pale px-3.5 py-1 rounded-full mb-2">
+                  পাত্রপক্ষ · Groom's Family
+                </span>
+                <h3 class="font-serifBn text-2xl sm:text-3xl font-bold text-crimson">কল্যাণীয় কৌস্তভ পল্লব</h3>
+                <p
+                  class="font-cinzel text-xs sm:text-sm tracking-[0.16em] text-gold-muted font-semibold uppercase mt-0.5">
+                  Kaustav Pallob
+                </p>
+                <p class="font-sansBn text-sm text-gold-muted font-medium mt-1">জ্যেষ্ঠ পুত্র · Eldest Son</p>
+              </div>
+              <div
+                class="w-12 h-12 rounded-full border border-gold/60 bg-ivory flex items-center justify-center text-crimson shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="space-y-4 font-tiro text-base sm:text-lg text-[#3A221A]">
+              <div>
+                <p><span class="font-sansBn font-semibold text-crimson text-sm sm:text-base">পিতা / Father:</span>
+                  শ্রীযুক্ত গৌতম পল্লব</p>
+                <p class="font-cinzel text-xs text-gold-muted tracking-wider pl-1">Sri Goutam Pallob</p>
+              </div>
+              <div>
+                <p><span class="font-sansBn font-semibold text-crimson text-sm sm:text-base">মাতা / Mother:</span>
+                  শ্রীমতী রীতা পল্লব</p>
+                <p class="font-cinzel text-xs text-gold-muted tracking-wider pl-1">Smt. Rita Pallob</p>
+              </div>
+              <div>
+                <p><span class="font-sansBn font-semibold text-crimson text-sm sm:text-base">ভ্রাতা / Brother:</span>
+                  কল্যাণীয় পুষ্পক পল্লব</p>
+                <p class="font-cinzel text-xs text-gold-muted tracking-wider pl-1">Pushpak Pallob</p>
+              </div>
+              <div class="pt-3 border-t border-gold/25">
+                <span class="font-sansBn font-semibold text-crimson text-sm sm:text-base block mb-0.5">নিবাস /
+                  Address:</span>
+                <p>১৩/৯, বহোল ওয়ালা রোড, বালী, হাওড়া</p>
+                <p class="font-cinzel text-xs text-gold-muted tracking-wide mt-0.5">13/9, Bahawala Road, Bally, Howrah
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bride's Family Card (পাত্রীপক্ষ) -->
+          <div
+            class="reveal bg-ivory-soft rounded-3xl border-2 border-gold/50 p-7 sm:p-9 shadow-[0_14px_40px_rgba(107,15,26,0.09)] relative overflow-hidden">
+            <div class="flex items-center justify-between mb-6 pb-4 border-b border-gold/30">
+              <div>
+                <span
+                  class="inline-block font-sansBn text-xs font-semibold bg-crimson text-gold-pale px-3.5 py-1 rounded-full mb-2">
+                  পাত্রীপক্ষ · Bride's Family
+                </span>
+                <h3 class="font-serifBn text-2xl sm:text-3xl font-bold text-crimson">কল্যাণীয়া জিনিয়া ঘোষ</h3>
+                <p
+                  class="font-cinzel text-xs sm:text-sm tracking-[0.16em] text-gold-muted font-semibold uppercase mt-0.5">
+                  Zinnia Ghosh
+                </p>
+                <p class="font-sansBn text-sm text-gold-muted font-medium mt-1">একমাত্র কন্যা · Only Daughter</p>
+              </div>
+              <div
+                class="w-12 h-12 rounded-full border border-gold/60 bg-ivory flex items-center justify-center text-crimson shrink-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path
+                    d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="space-y-4 font-tiro text-base sm:text-lg text-[#3A221A]">
+              <div>
+                <p><span class="font-sansBn font-semibold text-crimson text-sm sm:text-base">পিতা / Father:</span> সুনীল
+                  ঘোষ</p>
+                <p class="font-cinzel text-xs text-gold-muted tracking-wider pl-1">Sri Sunil Ghosh</p>
+              </div>
+              <div>
+                <p><span class="font-sansBn font-semibold text-crimson text-sm sm:text-base">মাতা / Mother:</span>
+                  শ্রীমতী চায়না ঘোষ</p>
+                <p class="font-cinzel text-xs text-gold-muted tracking-wider pl-1">Smt. China Ghosh</p>
+              </div>
+              <div class="pt-3 border-t border-gold/25">
+                <span class="font-sansBn font-semibold text-crimson text-sm sm:text-base block mb-0.5">নিবাস /
+                  Address:</span>
+                <p>৬৪ জান মহম্মদ ঘাট রোড, মহাকালীতলা, নৈহাটী, উত্তর-২৪ পরগনা</p>
+                <p class="font-cinzel text-xs text-gold-muted tracking-wide mt-0.5">64 Jan Mohammad Ghat Road,
+                  Mahakalitala, Naihati, North 24 Parganas</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- BOTTOM GOLD FILIGREE CHAIN BORDER BAND -->
+      <div class="filigree-band absolute bottom-0 left-0 right-0 z-20"></div>
+    </section>
+
+    <!-- =====================================================================
+         4. স্মারক লিপি · FORMAL INVITATION
+         ===================================================================== -->
+    <section id="letter" class="relative w-full bg-ivory-warm py-20 sm:py-28 px-4 sm:px-8 border-y border-gold/30">
+      <div class="max-w-3xl mx-auto">
+        <div
+          class="reveal relative bg-ivory-soft rounded-3xl border-2 border-gold p-7 sm:p-12 shadow-[0_20px_55px_rgba(107,15,26,0.14)] text-center">
+          <div class="absolute inset-3 border border-gold/40 rounded-2xl pointer-events-none"></div>
+
+          <p class="font-tiro text-crimson text-base sm:text-lg mb-1">শ্রীশ্রী প্রজাপতযে নমঃ</p>
+          <p class="font-cinzel text-xs tracking-[0.26em] text-gold-muted uppercase mb-2">Formal Invitation</p>
+          <h2 class="font-serifBn text-3xl sm:text-4xl font-bold text-crimson mb-2">স্মারক লিপি </h2>
+          <p class="font-sansBn text-sm text-gold-muted font-semibold tracking-wider mb-6">সবিনয় নিবেদন</p>
+
+          <div class="w-20 h-[1.5px] bg-gold mx-auto mb-7"></div>
+
+          <p
+            class="font-tiro text-base sm:text-lg md:text-[19px] text-[#3A221A] leading-[2] text-justify sm:text-center mb-5">
+            মহাশয়/মহাশয়া, প্রজাপতি ঋষির আশীর্বাদ মাথায় নিয়ে মঙ্গল শঙ্খ আর মাঙ্গলিক সানাইয়ের অনবদ্য সুরে সুর মিলিয়ে আগামী
+            ৯ই ফাল্গুন ১৪৩৩ সন (ইং ২২শে ফেব্রুয়ারী ২০২৭) সোমবার আমাদের জ্যেষ্ঠ পুত্র কল্যাণীয় কৌস্তভের সহিত নৈহাটী
+            নিবাসী সুনীল ঘোষ ও শ্রীমতী চায়না ঘোষ মহাশয়ার একমাত্র কন্যা কল্যাণীয়া জিনিয়ার শুভ পরিণয় সুসম্পন্ন হইবে।
+            এতদুপলক্ষে আগামী ১১ই ফাল্গুন ১৪৩৩ সন (ইং ২৪শে ফেব্রুয়ারী ২০২৭) বুধবার সন্ধ্যায় আপনি/সবান্ধবে কস্তরী ভিলা
+            অনুষ্ঠান ভবনে উপস্থিত থাকিয়া প্রীতিভোজে যোগদান করিয়া নবদম্পতিকে আশীর্বাদ দানে বাধিত করিবেন। পত্রদ্বারা
+            নিমন্ত্রণের ত্রুটি মার্জনীয়।
+          </p>
+
+          <div class="pt-6 border-t border-gold/35 flex flex-col items-center">
+            <p class="font-sansBn text-sm text-gold-muted font-semibold mb-1">বিনয়াবনত / With Warm Regards —</p>
+            <p class="font-serifBn text-xl sm:text-2xl font-bold text-crimson">শ্রীযুক্ত গৌতম পল্লব, শ্রীমতী রীতা পল্লব
+            </p>
+            <p class="font-cinzel text-xs sm:text-sm tracking-[0.16em] text-gold-muted uppercase mt-1">Goutam Pallob
+              &amp; Rita Pallob</p>
+            <p class="font-tiro text-sm text-[#6B4A3E] mt-1">(আপ্যায়ন আইনানুগ)</p>
+          </div>
+        </div>
+      </div>
+      <!-- BOTTOM GOLD FILIGREE CHAIN BORDER BAND -->
+      <div class="filigree-band absolute bottom-0 left-0 right-0 z-20"></div>
+    </section>
+
+    <!-- =====================================================================
+         5. শুভ ক্ষণ · SAVE THE DATE (COUNTDOWN & .ICS EXPORT)
+         ===================================================================== -->
+    <section id="countdown" class="relative w-full crimson-gradient alpona-bg py-20 sm:py-28 px-4 sm:px-8 text-ivory">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="reveal mb-8">
+          <p class="font-cinzel text-xs tracking-[0.28em] text-gold-pale/80 uppercase mb-2">Save The Date</p>
+          <h2 class="font-serifBn text-3xl sm:text-5xl font-bold gold-text mb-4">শুভ ক্ষণ </h2>
+        </div>
+
+        <!-- Event Toggle Buttons -->
+        <div class="reveal inline-flex flex-wrap justify-center gap-3 mb-8">
+          <button id="tab-wedding" type="button"
+            class="cd-tab-active font-sansBn text-sm font-semibold px-5 py-2.5 rounded-full border border-gold-light/60 text-ivory transition-all cursor-pointer">
+            শুভ বিবাহ · Wedding (22 Feb)
+          </button>
+          <button id="tab-reception" type="button"
+            class="font-sansBn text-sm font-semibold px-5 py-2.5 rounded-full border border-gold-light/60 text-ivory/90 hover:border-gold-light transition-all cursor-pointer">
+            বধূবরণ · Reception (24 Feb)
+          </button>
+        </div>
+
+        <p id="cd-event-label" class="reveal font-tiro text-gold-pale text-lg sm:text-xl mb-1">
+          ৯ই ফাল্গুন ১৪৩৩ সন • সোমবার, গোধূলী লগ্নে
+        </p>
+        <p id="cd-event-label-en"
+          class="reveal font-cinzel text-xs sm:text-sm tracking-[0.18em] text-gold-light/85 uppercase mb-7">
+          Monday, 22nd February 2027 · Godhuli Lagna (Evening)
+        </p>
+
+        <!-- Countdown Grid -->
+        <div class="reveal grid grid-cols-4 gap-3 sm:gap-5 max-w-2xl mx-auto mb-8">
+          <div class="rounded-2xl border border-gold-light/55 bg-black/25 backdrop-blur-sm py-5 px-2 shadow-lg">
+            <span id="cd-days" class="block font-serifBn text-2xl sm:text-5xl font-bold gold-text">০০</span>
+            <span class="font-sansBn text-xs sm:text-sm text-ivory/85 mt-1 block">দিন · Days</span>
+          </div>
+          <div class="rounded-2xl border border-gold-light/55 bg-black/25 backdrop-blur-sm py-5 px-2 shadow-lg">
+            <span id="cd-hours" class="block font-serifBn text-2xl sm:text-5xl font-bold gold-text">০০</span>
+            <span class="font-sansBn text-xs sm:text-sm text-ivory/85 mt-1 block">ঘণ্টা · Hrs</span>
+          </div>
+          <div class="rounded-2xl border border-gold-light/55 bg-black/25 backdrop-blur-sm py-5 px-2 shadow-lg">
+            <span id="cd-minutes" class="block font-serifBn text-2xl sm:text-5xl font-bold gold-text">০০</span>
+            <span class="font-sansBn text-xs sm:text-sm text-ivory/85 mt-1 block">মিনিট · Min</span>
+          </div>
+          <div class="rounded-2xl border border-gold-light/55 bg-black/25 backdrop-blur-sm py-5 px-2 shadow-lg">
+            <span id="cd-seconds" class="block font-serifBn text-2xl sm:text-5xl font-bold gold-text">০০</span>
+            <span class="font-sansBn text-xs sm:text-sm text-ivory/85 mt-1 block">সেকেন্ড · Sec</span>
+          </div>
+        </div>
+
+        <!-- Numeral Toggle & .ics Download -->
+        <div class="reveal flex flex-col sm:flex-row items-center justify-center gap-4">
+          <button id="toggle-numerals-btn" type="button"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-gold-light/50 text-gold-pale font-sansBn text-sm hover:bg-white/10 transition-colors cursor-pointer">
+            <span>বাংলা / English সংখ্যা</span>
+          </button>
+
+          <button id="download-ics-btn" type="button"
+            class="inline-flex items-center gap-2 bg-gradient-to-r from-gold-light to-gold text-crimson-deep font-sansBn font-bold px-7 py-3 rounded-full shadow-lg hover:scale-105 transition-transform cursor-pointer">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span>ক্যালেন্ডারে যোগ করুন · Add to Calendar </span>
+          </button>
+        </div>
+      </div>
+      <!-- BOTTOM GOLD FILIGREE CHAIN BORDER BAND -->
+      <div class="filigree-band absolute bottom-0 left-0 right-0 z-20"></div>
+    </section>
+
+    <!-- =====================================================================
+         6. অনুষ্ঠান সূচি · EVENTS & SCHEDULE
+         ===================================================================== -->
+    <section id="schedule" class="relative w-full bg-ivory py-20 sm:py-28 px-4 sm:px-8">
+      <div class="max-w-4xl mx-auto">
+        <div class="reveal text-center mb-14">
+          <p class="font-cinzel text-xs tracking-[0.28em] text-gold-muted uppercase mb-2">Events &amp; Schedule</p>
+          <h2 class="font-serifBn text-3xl sm:text-4xl font-bold text-crimson">অনুষ্ঠান সূচি </h2>
+        </div>
+
+        <div class="relative">
+          <div
+            class="absolute left-5 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-gold/30 via-gold to-gold/30 md:-translate-x-1/2">
+          </div>
+
+          <div class="space-y-12">
+            <!-- Event 1: শুভ বিবাহ -->
+            <div class="reveal relative flex flex-col md:flex-row items-start md:items-center">
+              <div class="md:w-1/2 md:pr-12 pl-14 md:pl-0 md:text-right w-full">
+                <div class="bg-ivory-soft p-6 sm:p-7 rounded-2xl border border-gold/55 shadow-md">
+                  <span
+                    class="inline-block font-sansBn text-xs font-semibold bg-crimson text-gold-pale px-3.5 py-1 rounded-full mb-3">
+                    ২২শে ফেব্রুয়ারী ২০২৭ · 22 Feb 2027
+                  </span>
+                  <h3 class="font-serifBn text-2xl sm:text-3xl font-bold text-crimson">শুভ বিবাহ</h3>
+                  <p class="font-cinzel text-xs tracking-[0.18em] text-gold-muted uppercase mb-3">
+                    Wedding Ceremony</p>
+                  <p class="font-tiro text-base text-[#3A221A] leading-relaxed">
+                    ৯ই ফাল্গুন ১৪৩৩ সন (ইং ২২শে ফেব্রুয়ারী, ২০২৭)<br />
+                    সোমবার, গোধূলী লগ্নে।
+                  </p>
+                  <p class="font-sansBn text-xs sm:text-sm text-[#6B4A3E] mt-2">
+                    Monday, 22nd February 2027 · Godhuli Lagna (Evening)
+                  </p>
+                </div>
+              </div>
+              <div
+                class="absolute left-5 md:left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-crimson border-2 border-gold-light text-gold-pale font-cinzel text-sm font-bold flex items-center justify-center shadow">
+                ০১
+              </div>
+              <div class="hidden md:block md:w-1/2"></div>
+            </div>
+
+            <!-- Event 2: বধূবরণ ও প্রীতিভোজ -->
+            <div class="reveal relative flex flex-col md:flex-row items-start md:items-center">
+              <div class="hidden md:block md:w-1/2"></div>
+              <div
+                class="absolute left-5 md:left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-crimson border-2 border-gold-light text-gold-pale font-cinzel text-sm font-bold flex items-center justify-center shadow">
+                ০২
+              </div>
+              <div class="md:w-1/2 md:pl-12 pl-14 w-full">
+                <div class="bg-ivory-soft p-6 sm:p-7 rounded-2xl border border-gold/55 shadow-md">
+                  <span
+                    class="inline-block font-sansBn text-xs font-semibold bg-crimson text-gold-pale px-3.5 py-1 rounded-full mb-3">
+                    ২৪শে ফেব্রুয়ারী ২০২৭ · 24 Feb 2027
+                  </span>
+                  <h3 class="font-serifBn text-2xl sm:text-3xl font-bold text-crimson">বধূবরণ ও প্রীতিভোজ</h3>
+                  <p class="font-cinzel text-xs tracking-[0.18em] text-gold-muted uppercase mb-3"> Reception</p>
+                  <p class="font-tiro text-base text-[#3A221A] leading-relaxed">
+                    ১১ই ফাল্গুন ১৪৩৩ সন (ইং ২৪শে ফেব্রুয়ারী, ২০২৭)<br />
+                    বুধবার সন্ধ্যায়।<br />
+                    <span class="font-sansBn text-sm font-semibold text-crimson mt-1 inline-block">স্থান: কস্তরী ভিলা
+                      অনুষ্ঠান বাড়ী</span>
+                  </p>
+                  <p class="font-sansBn text-xs sm:text-sm text-[#6B4A3E] mt-2">
+                    Wednesday, 24th February 2027 · Evening<br />
+                    Venue: Kasturi Villa Anusthan Bari
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- BOTTOM GOLD FILIGREE CHAIN BORDER BAND -->
+      <div class="filigree-band absolute bottom-0 left-0 right-0 z-20"></div>
+    </section>
+
+    <!-- =====================================================================
+         7. পথনির্দেশ · VENUE & DIRECTIONS
+         ===================================================================== -->
+    <section id="venue" class="relative w-full bg-ivory-warm py-20 sm:py-28 px-4 sm:px-8 border-t border-gold/30">
+      <div class="max-w-4xl mx-auto">
+        <div class="reveal text-center mb-12">
+          <h2 class="font-cinzel text-xs tracking-[0.28em] text-gold-muted uppercase mb-2">Venue &amp; Directions</h2>
+          <h2 class="font-serifBn text-3xl sm:text-4xl font-bold text-crimson">পথনির্দেশ </h2>
+        </div>
+
+        <div
+          class="reveal bg-ivory-soft rounded-3xl border-2 border-gold/60 p-7 sm:p-11 shadow-[0_18px_48px_rgba(107,15,26,0.12)] text-center">
+          <span
+            class="inline-block font-sansBn text-xs font-semibold tracking-widest bg-crimson text-gold-pale px-4 py-1 rounded-full mb-4">
+            বধূবরণ স্থান
+          </span>
+          <h3 class="font-serifBn text-3xl sm:text-4xl font-bold text-crimson mb-1">
+            কস্তরী ভিলা অনুষ্ঠান বাড়ী
+          </h3>
+          <p class="font-cinzel text-sm sm:text-base tracking-[0.18em] text-gold-muted uppercase mb-7">
+            Kasturi Villa Anusthan Bari
+          </p>
+
+          <!-- Directions Box -->
+          <div class="max-w-2xl mx-auto bg-ivory p-5 sm:p-6 rounded-2xl border border-gold/40 mb-8">
+            <p class="font-sansBn font-semibold text-crimson text-sm uppercase tracking-wider mb-2">পথনির্দেশ · How to
+              Reach</p>
+            <p class="font-tiro text-base sm:text-lg text-[#3A221A] leading-relaxed mb-3">
+              হাওড়া-মেইন লাইনে বালী বা বেলুড় স্টেশনে নামিয়া পূর্বদিকে টোটো বা অটোতে বালী শ্রীকৃষ্ণ হল স্টপেজে নামিয়া মে
+              কল স্কুলের পাশে কস্তরী ভিলা অনুষ্ঠান বাড়ী।
+            </p>
+            <p class="font-sansBn text-xs sm:text-sm text-[#6B4A3E] leading-relaxed border-t border-gold/25 pt-3">
+              Take Howrah Main Line to Bally or Belur station; head east by Toto/Auto to Bally Srikrishna Hall stoppage,
+              right next to May Call School.
+            </p>
+          </div>
+
+          <!-- Prominent Gold Google Maps Button -->
+          <a href="https://maps.app.goo.gl/CF9tF6qUF7rYp8zQ8" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 bg-gradient-to-r from-gold-light via-gold to-[#B88D1D] text-crimson-deep font-sansBn font-bold text-base px-8 py-4 rounded-full shadow-[0_10px_28px_rgba(201,162,39,0.4)] hover:scale-105 transition-transform mb-9">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>ম্যাপে দেখুন · Open in Google Maps</span>
+          </a>
+
+          <!-- Contact Numbers -->
+          <div class="pt-7 border-t border-gold/30">
+            <p class="font-sansBn text-sm font-semibold text-crimson mb-3">প্রয়োজনে / Contact:</p>
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+              <a href="tel:8777459815"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-crimson/40 bg-ivory text-crimson font-cinzel font-semibold text-sm sm:text-base hover:bg-crimson hover:text-gold-pale transition-colors">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span>8777459815</span>
+              </a>
+              <a href="tel:6290376827"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-crimson/40 bg-ivory text-crimson font-cinzel font-semibold text-sm sm:text-base hover:bg-crimson hover:text-gold-pale transition-colors">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <span>6290376827</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- BOTTOM GOLD FILIGREE CHAIN BORDER BAND -->
+      <div class="filigree-band absolute bottom-0 left-0 right-0 z-20"></div>
+    </section>
+
+    <!-- =====================================================================
+         8. FOOTER
+         ===================================================================== -->
+    <footer class="relative w-full crimson-gradient alpona-bg text-ivory pt-20 pb-14 px-4 text-center overflow-hidden">
+      <div class="relative z-10 max-w-2xl mx-auto">
+        <p class="font-tiro text-gold-pale text-lg mb-1">শ্রীশ্রী প্রজাপতযে নমঃ</p>
+        <p class="font-cinzel text-xs tracking-[0.26em] text-gold-light/80 uppercase mb-3">Your Presence Is Our Blessing
+        </p>
+        <h2 class="font-serifBn text-3xl pt-2 sm:text-5xl font-bold gold-text mb-4">আপনাদের উপস্থিতি একান্ত কাম্য</h2>
+
+        <div class="flex items-center justify-center gap-3 my-6">
+          <span class="h-[1px] w-14 bg-gold-light/50"></span>
+          <span class="text-gold-light text-lg">❦</span>
+          <span class="h-[1px] w-14 bg-gold-light/50"></span>
+        </div>
+
+        <p class="font-sansBn text-sm text-ivory/80 mb-1">বিনয়াবনত</p>
+        <p class="font-serifBn text-2xl sm:text-3xl font-bold gold-text mb-1 pt-1">গৌতম পল্লব ও রীতা পল্লব</p>
+        <p class="font-cinzel text-xs sm:text-sm tracking-[0.18em] text-gold-pale/90 uppercase mb-3">Goutam Pallob &amp;
+          Rita Pallob</p>
+        <p class="font-tiro text-sm text-gold-pale/85 mb-8">কৌস্তভ ও জিনিয়া • ২২ ও ২৪ ফেব্রুয়ারী ২০২৭ (Kaustav &amp;
+          Zinnia · Feb 22 &amp; 24, 2027)</p>
+
+        <button id="back-to-top-btn" type="button"
+          class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-gold-light/60 text-gold-pale font-sansBn text-sm hover:bg-gold-light hover:text-crimson-deep transition-colors cursor-pointer">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>উপরে ফিরে যান · Back to Top</span>
+        </button>
+      </div>
+      <!-- BOTTOM GOLD FILIGREE CHAIN BORDER BAND -->
+      <div class="filigree-band absolute bottom-0 left-0 right-0 z-20"></div>
+      </section>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       JAVASCRIPT: Envelope Open, Live Countdown Toggle, .ics Export & Reveals
+       ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // 1. Opening Envelope Animation
+      const splashScreen = document.getElementById('splash-screen');
+      const splashEnvelope = document.getElementById('splash-envelope');
+
+      function openEnvelope() {
+        if (!splashEnvelope || !splashScreen) return;
+        splashEnvelope.classList.add('env-opened');
+        setTimeout(() => {
+          splashScreen.classList.add('fade-out');
+          document.body.classList.remove('splash-active');
+        }, 700);
+      }
+
+      if (splashEnvelope) {
+        splashEnvelope.addEventListener('click', openEnvelope);
+        splashEnvelope.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openEnvelope();
+          }
+        });
+      }
+
+      // 2. Live Countdown Timer with Toggle (Wedding: Feb 22, Reception: Feb 24, 2027)
+      const events = {
+        wedding: {
+          timestamp: new Date('2027-02-22T17:30:00+05:30').getTime(),
+          label: '৯ই ফাল্গুন ১৪৩৩ সন • সোমবার, গোধূলী লগ্নে',
+          labelEn: 'Monday, 22nd February 2027 · Godhuli Lagna (Evening)'
+        },
+        reception: {
+          timestamp: new Date('2027-02-24T18:30:00+05:30').getTime(),
+          label: '১১ই ফাল্গুন ১৪৩৩ সন • বুধবার সন্ধ্যায় (কস্তরী ভিলা অনুষ্ঠান বাড়ী)',
+          labelEn: 'Wednesday, 24th February 2027 · Evening (Kasturi Villa Anusthan Bari)'
+        }
+      };
+
+      let activeEventKey = 'wedding';
+      let useBanglaNumerals = true;
+
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMinutes = document.getElementById('cd-minutes');
+      const elSeconds = document.getElementById('cd-seconds');
+      const elLabel = document.getElementById('cd-event-label');
+      const elLabelEn = document.getElementById('cd-event-label-en');
+      const tabWedding = document.getElementById('tab-wedding');
+      const tabReception = document.getElementById('tab-reception');
+      const toggleNumeralsBtn = document.getElementById('toggle-numerals-btn');
+
+      function formatNumber(num) {
+        const padded = String(num).padStart(2, '0');
+        if (!useBanglaNumerals) return padded;
+        const bn = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+        return padded.replace(/\d/g, (d) => bn[Number(d)]);
+      }
+
+      function updateCountdown() {
+        const diff = events[activeEventKey].timestamp - Date.now();
+        if (diff <= 0) {
+          elDays.textContent = formatNumber(0);
+          elHours.textContent = formatNumber(0);
+          elMinutes.textContent = formatNumber(0);
+          elSeconds.textContent = formatNumber(0);
+          return;
+        }
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        elDays.textContent = formatNumber(days);
+        elHours.textContent = formatNumber(hours);
+        elMinutes.textContent = formatNumber(minutes);
+        elSeconds.textContent = formatNumber(seconds);
+      }
+
+      function switchEvent(key) {
+        activeEventKey = key;
+        if (elLabel) elLabel.textContent = events[key].label;
+        if (elLabelEn) elLabelEn.textContent = events[key].labelEn;
+        if (key === 'wedding') {
+          tabWedding.classList.add('cd-tab-active');
+          tabReception.classList.remove('cd-tab-active');
+        } else {
+          tabReception.classList.add('cd-tab-active');
+          tabWedding.classList.remove('cd-tab-active');
+        }
+        updateCountdown();
+      }
+
+      if (tabWedding && tabReception) {
+        tabWedding.addEventListener('click', () => switchEvent('wedding'));
+        tabReception.addEventListener('click', () => switchEvent('reception'));
+      }
+
+      if (toggleNumeralsBtn) {
+        toggleNumeralsBtn.addEventListener('click', () => {
+          useBanglaNumerals = !useBanglaNumerals;
+          updateCountdown();
+        });
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // 3. Download Combined .ics Calendar File for Both Events
+      const downloadIcsBtn = document.getElementById('download-ics-btn');
+      if (downloadIcsBtn) {
+        downloadIcsBtn.addEventListener('click', () => {
+          const icsContent = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'PRODID:-//Kaustav & Zinnia//Shubho Porinoy & Bodhuboron//BN',
+            'BEGIN:VEVENT',
+            'UID:kaustav-zinnia-wedding-2027@invite',
+            'DTSTAMP:20261219T000000Z',
+            'DTSTART:20270222T120000Z',
+            'DTEND:20270222T163000Z',
+            'SUMMARY:শুভ বিবাহ - কৌস্তভ পল্লব ও জিনিয়া ঘোষ',
+            'DESCRIPTION:৯ই ফাল্গুন ১৪৩৩ সন (ইং ২২শে ফেব্রুয়ারী ২০২৭) সোমবার, গোধূলী লগ্নে।',
+            'END:VEVENT',
+            'BEGIN:VEVENT',
+            'UID:kaustav-zinnia-reception-2027@invite',
+            'DTSTAMP:20261219T000000Z',
+            'DTSTART:20270224T130000Z',
+            'DTEND:20270224T173000Z',
+            'SUMMARY:বধূবরণ ও প্রীতিভোজ - কৌস্তভ পল্লব ও জিনিয়া ঘোষ',
+            'DESCRIPTION:১১ই ফাল্গুন ১৪৩৩ সন (ইং ২৪শে ফেব্রুয়ারী ২০২৭) বুধবার সন্ধ্যায়। প্রয়োজনে: 8777459815 / 6290376827',
+            'LOCATION:কস্তরী ভিলা অনুষ্ঠান বাড়ী (Kasturi Villa Anusthan Bari), Bally, Howrah - https://maps.app.goo.gl/CF9tF6qUF7rYp8zQ8',
+            'END:VEVENT',
+            'END:VCALENDAR'
+          ].join('\r\n');
+
+          const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'kaustav-zinnia-wedding-reception.ics';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+        });
+      }
+
+      // 4. Smooth Scroll Reveal Animations
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('in-view');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        reveals.forEach((el) => observer.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('in-view'));
+      }
+
+      // 5. Back to Top
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    })();
+
+    // 6. Falling Flower Petals from the Diyas (5–8 petals every 10 seconds)
+    const heroSection = document.getElementById('hero');
+    const petalColors = ['#E5C158', '#F5E3A8', '#D9434F', '#FFFFFF']; // Gold, pale gold, rose-red, white
+
+    function spawnPetalBatch() {
+      if (!heroSection) return;
+      const count = 5 + Math.floor(Math.random() * 30); // 5 to 8 petals
+      const leftLamp = heroSection.querySelector('.lamp-left');
+      const rightLamp = heroSection.querySelector('.lamp-right');
+      const heroRect = heroSection.getBoundingClientRect();
+
+      for (let i = 0; i < count; i++) {
+        setTimeout(() => {
+          const fromLeft = i % 2 === 0;
+          const lamp = fromLeft ? leftLamp : rightLamp;
+          if (!lamp) return;
+
+          const lampRect = lamp.getBoundingClientRect();
+          const startX = lampRect.left - heroRect.left + lampRect.width / 2 + (Math.random() * 24 - 12);
+          const startY = lampRect.top - heroRect.top + lampRect.height * 0.68;
+
+          const petal = document.createElement('span');
+          petal.className = 'petal';
+          petal.style.left = `${startX}px`;
+          petal.style.top = `${startY}px`;
+          petal.style.setProperty('--drift-x', `${(fromLeft ? 1 : -1) * (20 + Math.random() * 90)}px`);
+          petal.style.setProperty('--fall-y', `${380 + Math.random() * 260}px`);
+          petal.style.setProperty('--rot', `${180 + Math.random() * 360}deg`);
+          petal.style.animationDuration = `${6 + Math.random() * 4}s`;
+
+          const color = petalColors[Math.floor(Math.random() * petalColors.length)];
+          const size = 10 + Math.floor(Math.random() * 6);
+          petal.innerHTML = `<svg width="${size}" height="${size * 1.35}" viewBox="0 0 12 16" fill="none">
+        <path d="M6 0 C11 5 12 12 6 16 C0 12 1 5 6 0Z" fill="${color}"/>
+      </svg>`;
+
+          heroSection.appendChild(petal);
+          petal.addEventListener('animationend', () => petal.remove());
+        }, i * (900 + Math.random() * 600)); // Staggered over ~10 seconds
+      }
+    }
+
+    spawnPetalBatch();
+    setInterval(spawnPetalBatch, 10000);
+  </script>
+</body>
+
+</html>

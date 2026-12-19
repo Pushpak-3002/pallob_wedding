@@ -953,12 +953,55 @@
       <div class="filigree-band absolute bottom-0 left-0 right-0 z-20"></div>
       </section>
     </footer>
+    <audio id="bg-audio" src="./wedding-music.mp3" loop preload="metadata"></audio>
+
+    <button
+      id="audio-toggle-btn"
+      type="button"
+      aria-label="Toggle wedding music"
+      class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-crimson-deep/90 text-gold-pale border-2 border-gold-light shadow-[0_10px_28px_rgba(0,0,0,0.45)] backdrop-blur-sm hover:scale-105 transition-transform cursor-pointer font-sansBn text-xs sm:text-sm"
+    >
+      <span id="audio-icon">♪</span>
+      <span id="audio-label">Music: Off</span>
+    </button>
   </main>
 
   <!-- =====================================================================
        JAVASCRIPT: Envelope Open, Live Countdown Toggle, .ics Export & Reveals
        ===================================================================== -->
   <script>
+
+    const bgAudio = document.getElementById('bg-audio');
+    const audioToggleBtn = document.getElementById('audio-toggle-btn');
+    const audioLabel = document.getElementById('audio-label');
+    
+    function syncAudioUI() {
+      if (!bgAudio || !audioLabel) return;
+      audioLabel.textContent = bgAudio.paused ? 'Music: Off' : 'Music: On';
+    }
+    
+    async function playWeddingAudio() {
+      if (!bgAudio) return;
+      try {
+        bgAudio.volume = 0.45;
+        await bgAudio.play();
+      } catch (_) {
+        // Ignore if blocked; user can toggle manually
+      }
+      syncAudioUI();
+    }
+    
+    if (audioToggleBtn && bgAudio) {
+      audioToggleBtn.addEventListener('click', () => {
+        if (bgAudio.paused) {
+          playWeddingAudio();
+        } else {
+          bgAudio.pause();
+          syncAudioUI();
+        }
+      });
+    }
+    
     (function () {
       'use strict';
 
@@ -976,6 +1019,7 @@
           document.body.scrollTop = 0;
 
           splashEnvelope.classList.add('env-opened');
+          playWeddingAudio();
         setTimeout(() => {
           splashScreen.classList.add('fade-out');
           document.body.classList.remove('splash-active');

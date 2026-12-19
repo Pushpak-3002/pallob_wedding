@@ -968,7 +968,14 @@
 
       function openEnvelope() {
         if (!splashEnvelope || !splashScreen) return;
-        splashEnvelope.classList.add('env-opened');
+        if (window.location.hash) {
+            history.replaceState(null, '', window.location.pathname + window.location.search);
+          }
+          window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+          document.documentElement.scrollTop = 0;
+          document.body.scrollTop = 0;
+
+          splashEnvelope.classList.add('env-opened');
         setTimeout(() => {
           splashScreen.classList.add('fade-out');
           document.body.classList.remove('splash-active');
